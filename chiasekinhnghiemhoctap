@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+
+<style>
+<style>
+
+body{
+background:white;
+font-family:Lucida Sans;
+margin:0;
+}
+.page{
+display:none;
+padding:10px;
+}
+
+.active{
+display:block;
+}
+
+/* HEADER */
+header{
+background:#f6ece3;
+padding:20px;
+}
+
+button{
+padding:10px 20px;
+margin:5px;
+border:none;
+border-radius:20px;
+background:#68191e;
+color:white;
+cursor:pointer;
+}
+
+.container{
+max-width:1000px;
+margin:auto;
+text-align:center;
+}
+
+.content{
+display:flex;
+align-items:center;
+gap:20px;
+}
+
+.text{
+flex:1
+}
+
+.image{
+flex:1;
+}
+
+.image img{
+width:100%;
+max-width:600px;
+border-radius:40px;
+}
+
+.hero{
+text-align:center;
+padding:60px;
+background:white;
+}
+.hero span{
+color:#002147;
+}
+/* FORM */
+
+.form-section{
+display:flex;
+justify-content:center;
+margin-top:30px;
+}
+
+.form-box{
+background:white;
+padding:35px;
+border-radius:10px;
+width:400px;
+box-shadow:0 3px 10px rgba(0,0,0,0.1);
+}
+
+.form-group{
+margin-bottom:15px;
+}
+
+.form-group input,
+.form-group textarea{
+width:100%;
+border:none;
+border-bottom:1px solid #ccc;
+padding:8px;
+font-size:14px;
+}
+
+.form-box button{
+background:#68191e;
+color:white;
+border:none;
+padding:10px 20px;
+border-radius:5px;
+cursor:pointer;
+}
+li{text-align:left}
+
+.card{
+background:#f2c4cd;
+padding:30px;
+border-radius:10px;
+box-shadow:0 3px 10px rgba(0,0,0,0.1);
+cursor:pointer;
+transition:0.3s;
+text-align:center;
+}
+.card1{
+background:#f6f7fb;
+padding:30px;
+border-radius:10px;
+box-shadow:0 3px 10px rgba(0,0,0,0.1);
+cursor:pointer;
+transition:0.3s;
+text-align:center;
+}
+.card:hover{
+transform:translateY(-5px);
+}
+
+.card img{
+margin-bottom:10px;
+}
+
+.card p{
+display:none;
+color:#555;
+margin-top:10px;
+font-size:14px;
+text-align:left;
+}
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:25px;
+margin-top:40px;
+}
+p{ font-size:23px;}
+footer{
+background:#68191e;
+color:white;
+text-align:center;
+padding:20px;
+}
+.media{
+display:flex;
+gap:20px;
+align-items:center;
+}
+
+.video, .image1{
+flex:1;
+}
+
+.image img1{
+width:100%;
+border-radius:20px;
+}
+li{font-size:22px; color:#051f45}
+
+
+</style>
+</head>
+
+<body>
+
+<!-- ================= TRANG CHÍNH ================= -->
+<div id="home" class="page active">
+
+<header>
+
+<div class="content">
+
+<div class="text">
+
+<h1 style="font-size:50px">
+Workshop</h1>
+<h1 style="color:#68191e; font-size: 50px">Chia sẻ
+Kinh nghiệm <span style="color:#68191e">Thủ khoa</span>
+</h1>
+
+<p><i>Tri thức ở đâu chúng ta vươn tới đó</i></p>
+
+</div>
+
+<div class="image">
+
+<img src="https://cdn.tgdd.vn/Files/2021/02/03/1325393/60-nhung-cau-noi-hay-ve-hoc-tap-tao-dong-luc-co-g-7.jpg">
+
+</div>
+
+</div>
+
+</header>
+<br>
+<button onclick="showPage('page1')">Đối Tượng</button>
+<button onclick="showPage('page2')">Mục Tiêu</button>
+<button onclick="showPage('page3')">Nội Dung</button>
+<button onclick="showPage('page4')">Khách Mời</button>
+<button onclick="showPage('page5')">Đăng Ký</button>
+<div class="hero">
+<h2 style="font-size:35px">Chinh phục <span style="color:#68191e"> Ước mơ Thủ Khoa</span></h2>
+<p style="font-size:25px"> Mỗi chúng ta đều có một vị trí trong hành trình học tập của mình. Nhưng điều quan trọng là: </p>
+<p style=" color:#6c0820"><i>
+"Bạn chọn làm kẻ đứng sau quan sát, hay người dẫn đầu làm chủ cuộc chơi?"
+</i></p>
+
+<br>
+
+<div class="media">
+  
+  <div class="video">
+    <iframe width="100%" height="250"
+    src="https://www.youtube.com/embed/8IWTA20ONdg"
+    frameborder="0" allowfullscreen></iframe>
+  </div>
+
+  <div class="image">
+    <img src="https://i.pinimg.com/1200x/86/12/53/8612530e5ff7f575d45ff1674e85ebb4.jpg">
+  </div>
+
+</div>
+
+<br><br>
+<p style="text-align:justify" >Trong hành trình học tập, mỗi người đều có những khó khăn, áp lực và cả những phương pháp riêng để vượt qua. Hiểu được điều đó, workshop “Chia sẻ kinh nghiệm học tập hiệu quả” được tổ chức nhằm tạo ra một không gian giao lưu, học hỏi và truyền cảm hứng cho học sinh.</p>
+
+<p style="text-align:justify" >Tại đây, người tham gia sẽ được tiếp cận với nhiều phương pháp học tập hiệu quả như cách ghi nhớ bài nhanh, kỹ năng quản lý thời gian, cách ôn thi khoa học và giữ vững tinh thần trong những giai đoạn áp lực.</p>
+
+<p style="text-align:justify" >Không chỉ dừng lại ở việc lắng nghe, workshop còn tạo điều kiện để các bạn trực tiếp đặt câu hỏi, trao đổi và thảo luận cùng diễn giả. Qua đó, mỗi người có thể tìm ra phương pháp phù hợp với bản thân, xây dựng động lực học tập và định hướng rõ ràng hơn cho tương lai.</p>
+
+<p style="text-align:justify" >Với nội dung thiết thực, không khí gần gũi và tinh thần chia sẻ tích cực, workshop hứa hẹn sẽ mang đến những giá trị ý nghĩa, giúp các bạn học sinh tự tin hơn trên con đường chinh phục tri thức.</p>
+<br>
+
+
+<hr>
+<p style="text-align:justify"><b>Thông tin liên hệ</b></p>
+<p style="text-align:justify; font-size:17px">Email: wsthukhoa@gmail.com</p>
+<p style="text-align:justify;font-size:17px" >SĐT: 0123 0456 789</p>
+
+</div>
+<footer>
+
+<p>© 2026 Workshop Thủ Khoa</p>
+
+</footer>
+</div>
+
+
+
+<!-- ================= TRANG 1 ================= -->
+<div id="page1" class="page">
+<header>
+<div class="content">
+
+<div class="text">
+
+<h1 style="font-size:50px">
+Workshop</h1>
+<h1 style="color:#68191e; font-size: 50px">Chia sẻ
+Kinh nghiệm <span style="color:#68191e">Thủ khoa</span>
+</h1>
+
+<p><i>Tri thức ở đâu chúng ta vươn tới đó</i></p>
+
+</div>
+
+<div class="image">
+<img src="https://cdn.tgdd.vn/Files/2021/02/03/1325393/60-nhung-cau-noi-hay-ve-hoc-tap-tao-dong-luc-co-g-7.jpg">
+
+</div>
+
+</div>
+</header>
+<h1 style="text-align:center;color:#68191e">Đối tượng</h1>
+<div class="container">
+<p style="text-align:center;color:#6c0820"><i>"Mỗi người giỏi đều từng là người bắt đầu học hỏi"</i></p>
+  <br>
+  <div class="image">
+  <img src="https://img.vietcetera.com/uploads/images/04-jun-2021/5191825-768x432-1622785320432.jpg">
+<p style="text-align:justify"> Không phải ai cũng có cùng điểm xuất phát, nhưng ai cũng có cơ hội học hỏi và phát triển nếu được định hướng đúng. Vì vậy Workshop được mở ra để giúp đỡ:</p>
+  <br>
+  <ul class="card">
+        <li>Học sinh THPT, đặc biệt là học sinh lớp 12 đang chuẩn bị cho kỳ thi đại học.</li>
+        <li>Những bạn muốn cải thiện điểm số hoặc hướng tới top đầu lớp, top đầu trường.</li>
+        <li>Học sinh mất định hướng học tập, không biết bắt đầu học từ đâu, không biết cách lập kế hoạch ôn tập.</li>
+        <li>Học sinh có mục tiêu cao, muốn đạt thủ khoa, á khoa, muốn thi vào các trường đại học top.</li>
+      </ul>
+      <br>
+<p style="text-align:justify">Chương trình phù hợp với cả những bạn đã có phương pháp học ổn định nhưng muốn tối ưu hiệu quả, lẫn những bạn vẫn đang tìm kiếm cách học phù hợp hoặc thiếu động lực trong quá trình học tập. Đây cũng là cơ hội để các bạn mong muốn bứt phá giới hạn bản thân, cải thiện tư duy và xây dựng thói quen học tập tích cực.</p>
+
+<p style="text-align:justify">Dù bạn đang ở vạch xuất phát hay đã đi được một chặng đường dài, chỉ cần bạn sẵn sàng thay đổi và phát triển, workshop luôn là nơi dành cho bạn.</p>
+    <br>
+    <hr>
+<p style="text-align:justify"><b>Thông tin liên hệ</b></p>
+<p style="text-align:justify; font-size:17px">Email: wsthukhoa@gmail.com</p>
+<p style="text-align:justify;font-size:17px" >SĐT: 0123 0456 789</p>
+
+<button onclick="showPage('home')">⬅ Quay lại</button>
+<br>
+<footer>
+
+<p>© 2026 Workshop Thủ Khoa</p>
+
+</footer>
+</div>
+</div>
+</div>
+
+
+
+<!-- ================= TRANG 2 ================= -->
+<div id="page2" class="page">
+<header>
+<div class="content">
+<div class="text">
+<h1 style="font-size:50px">
+Workshop</h1>
+<h1 style="color:#68191e; font-size: 50px">Chia sẻ
+Kinh nghiệm <span style="color:#68191e">Thủ khoa</span>
+</h1>
+
+<p><i>Tri thức ở đâu chúng ta vươn tới đó</i></p>
+
+
+</div>
+
+<div class="image">
+
+<img src="https://cdn.tgdd.vn/Files/2021/02/03/1325393/60-nhung-cau-noi-hay-ve-hoc-tap-tao-dong-luc-co-g-7.jpg">
+
+</div>
+
+</div>
+</header>
+
+<h1 style="text-align:center;color:#68191e">Mục tiêu</h1>
+<div class="container">
+<p style="text-align:center;color:#6c0820"><i>"Cam kết sự bùng nổ, đập tan mọi giới hạn, kiến tạo lộ trình điểm số không tưởng"</i></p>
+<br>
+<img src="https://base.vn/wp-content/uploads/2024/11/khach-hang-muc-tieu.webp" alt="lgbt"witdth="550"height="250"style="display: block; margin: auto;">
+<br>
+<p style="text-align:justify" >Chúng tôi không ở đây để nói về những lý thuyết suông. Mục tiêu tối thượng của workshop là trang bị cho bạn một "bộ áo giáp" tư duy sắc bén, giúp bạn tiết kiệm 50% thời gian ôn tập nhưng hiệu quả tăng gấp đôi. Tại đây, bạn sẽ được khai phá sức mạnh tiềm ẩn, biến những mục tiêu "không thể" thành "có thể" và biến giấc mơ Thủ khoa thành hiện thực nằm trong tầm tay!</p>
+
+<br>
+<ul class="card">
+<li>Tăng khả năng đỗ đại học lên mức cao nhất.</li>
+<li>Hiểu rõ phương pháp học đúng đắn, tránh học sai cách.</li>
+<li>Tiết kiệm thời gian ôn tập nhờ lộ trình rõ ràng.</li>
+<li>Tiếp cận kinh nghiệm thực tế từ các thủ khoa.</li>
+<li>Có thêm động lực học tập và định hướng tương lai.</li>
+<li>Cung cấp tài liệu giúp học sinh xây dựng tư duy học tập khoa học và hiệu quả.</li>
+</ul>
+<br><br>
+<p style="text-align:justify" >Bên cạnh đó, workshop còn nhằm khơi dậy động lực học tập, giúp các bạn thay đổi tư duy và chủ động hơn trong hành trình phát triển bản thân. Không chỉ dừng lại ở kiến thức, chương trình mong muốn tạo ra một môi trường tích cực để học sinh giao lưu, học hỏi và định hướng rõ ràng hơn cho tương lai.</p>
+<button onclick="showPage('home')">⬅ Quay lại</button>
+<br>
+<hr>
+<p style="text-align:justify"><b>Thông tin liên hệ</b></p>
+<p style="text-align:justify; font-size:17px">Email: wsthukhoa@gmail.com</p>
+<p style="text-align:justify;font-size:17px" >SĐT: 0123 0456 789</p>
+
+<footer>
+
+<p>© 2026 Workshop Thủ Khoa</p>
+
+</footer>
+</div>
+</div>
+
+
+
+<!-- ================= TRANG 3 ================= -->
+<div id="page3" class="page">
+<header>
+<div class="content">
+<div class="text">
+<h1 style="font-size:50px">
+Workshop</h1>
+<h1 style="color:#68191e; font-size: 50px">Chia sẻ
+Kinh nghiệm <span style="color:#68191e">Thủ khoa</span>
+</h1>
+
+<p><i>Tri thức ở đâu chúng ta vươn tới đó</i></p>
+
+</div>
+
+<div class="image">
+
+<img src="https://cdn.tgdd.vn/Files/2021/02/03/1325393/60-nhung-cau-noi-hay-ve-hoc-tap-tao-dong-luc-co-g-7.jpg">
+
+</div>
+
+</div>
+</header>
+<h1 style="text-align:center;color:#68191e">Nội dung</h1>
+<div class="container">
+<p style="text-align:center;color:#6c0820"><i>
+“Chia sẻ tri thức là cách nhanh nhất để tri thức lan tỏa.”</i>
+</p>
+<p style="text-align:justify">
+Workshop mang đến nhiều nội dung thiết thực thông qua các phần chia sẻ kinh nghiệm, hỏi đáp trực tiếp, tư vấn học tập và cung cấp tài liệu hữu ích.
+</p>
+<div class="grid">
+<div class="card1" onclick="toggle(this)">
+<img src="https://cdn-icons-png.flaticon.com/512/2921/2921222.png" width="70">
+<h2>Chia sẻ kinh nghiệm</h2>
+<p>
+Các thủ khoa chia sẻ phương pháp học tập hiệu quả, cách ôn thi và kinh nghiệm đạt điểm cao trong các kì thi quan trọng.
+</p>
+
+</div>
+
+
+
+<div class="card1" onclick="toggle(this)">
+
+<img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" width="70">
+
+<h2>Hỏi đáp</h2>
+
+<p>
+Học sinh có thể đặt câu hỏi trực tiếp và nhận được lời giải đáp về cách học, ôn thi và định hướng tương lai.
+</p>
+
+</div>
+
+
+
+<div class="card1" onclick="toggle(this)">
+
+<img src="https://cdn-icons-png.flaticon.com/512/921/921347.png" width="70">
+
+<h2>Tư vấn học tập</h2>
+
+<p>
+Hướng dẫn cách lập kế hoạch học tập, phân bổ thời gian và lựa chọn phương pháp học phù hợp để đạt kết quả tốt hơn.
+</p>
+
+</div>
+
+
+
+<div class="card1" onclick="toggle(this)">
+
+<img src="https://cdn-icons-png.flaticon.com/512/2920/2920277.png" width="70">
+
+<h2>Tài liệu</h2>
+
+<p>
+Cung cấp tài liệu ôn tập, đề luyện và các phương pháp học tập giúp học sinh nâng cao hiệu quả học tập.
+</p>
+
+</div>
+
+</div>
+<p style="text-align:justify"> Bên cạnh đó, chương trình còn đề cập đến các kỹ năng quan trọng như quản lý thời gian, xây dựng kế hoạch học tập và duy trì sự tập trung trong quá trình học. Những kinh nghiệm thực tế trong việc ôn thi và vượt qua áp lực cũng sẽ được chia sẻ, giúp các bạn có cái nhìn rõ ràng hơn và tự tin hơn khi đối mặt với các kỳ thi quan trọng.</p>
+
+<button onclick="showPage('home')">⬅ Quay lại</button>
+<br>
+<hr>
+<p style="text-align:justify"><b>Thông tin liên hệ</b></p>
+<p style="text-align:justify; font-size:17px">Email: wsthukhoa@gmail.com</p>
+<p style="text-align:justify;font-size:17px" >SĐT: 0123 0456 789</p>
+
+<footer>
+
+<p>© 2026 Workshop Thủ Khoa</p>
+
+</footer>
+
+
+</div>
+</div>
+<!-- ================= TRANG 4 ================= -->
+<div id="page4" class="page">
+<header>
+<div class="content">
+<div class="text">
+<h1 style="font-size:50px">
+Workshop</h1>
+<h1 style="color:#68191e; font-size: 50px">Chia sẻ
+Kinh nghiệm <span style="color:#68191e">Thủ khoa</span>
+</h1>
+
+<p><i>Tri thức ở đâu chúng ta vươn tới đó</i></p>
+
+</div>
+
+<div class="image">
+
+<img src="https://cdn.tgdd.vn/Files/2021/02/03/1325393/60-nhung-cau-noi-hay-ve-hoc-tap-tao-dong-luc-co-g-7.jpg">
+
+</div>
+
+</div>
+</header>
+<h1 style="text-align:center;color:#68191e">Khách mời</h1>
+<div class="container">
+<p style="text-align:center;color:#6c0820"><i>"Người truyền cảm hứng không chỉ chia sẻ kiến thức, mà còn thắp lên động lực để bạn thay đổi."</i></p>
+
+<p style="text align:left"><b> 1.An Khánh Huy</b></p>
+<img src="https://i.pinimg.com/736x/d4/ae/16/d4ae16520bc744076ec1181671552d2a.jpg"width="=300"height="400">
+<ol class="card1"type="a" start="a" >
+<li>Thành tích học tập</li>
+<ul>
+<li>Thủ khoa đầu ra Trường THPT chuyên Hà Nội – Amsterdam</li>
+<li>Đạt 29,25 điểm khối A00 (Toán: 9,8; Vật lý: 9,75; Hóa học: 9,7) trong kỳ thi tốt nghiệp THPT</li>
+<li>Đạt chứng chỉ IELTS 7.5</li>
+<li>Học sinh giỏi 3 năm THPT, GPA luôn thuộc top đầu khối</li>
+<li>Đạt giải Nhì học sinh giỏi cấp Thành phố môn Vật lý</li>
+</ul>
+<br>
+<li>Thành tích ngoại khoá</li>
+<ul>
+<li>Founder CLB Cờ vua “Ams Gambit Club”</li>
+<li>Tổ chức và điều hành các giải đấu cờ vua nội bộ và giao lưu liên trường</li>
+<li>Thành viên CLB học thuật và tham gia các hoạt động STEM của trường</li>
+<li>Đạt Huy chương Vàng môn bơi lội tại giải “Hanoi Student Swimming Championship 2023"</li>
+</ul>
+</ol>
+<br>
+<p style="text align:left"><b>2.Nghiêm Sơn Hoàng</b></p>
+<img src="https://i.pinimg.com/736x/26/35/b8/2635b8f4fe9935dc3d83e26a3bd59166.jpg"width="=300"height="400">
+<ol class="card1"type="a" start="a" >
+<li>Thành tích học tập</li>
+<ul>
+<li>Thủ khoa đầu vào chuyên Văn, Trường Đại học Khoa học Xã hội và Nhân văn</li>
+<li>Đạt 28,75 điểm khối C00 (Văn: 9,5; Sử: 9,75; Địa: 9,5) trong kỳ thi tốt nghiệp THPT</li>
+<li>Đạt chứng chỉ IELTS 8.0</li>
+<li>Giải Nhì học sinh giỏi cấp tỉnh môn Ngữ văn</li>
+<li>Học sinh giỏi 3 năm THPT, GPA lớp 12 đạt 9,4</li>
+</ul>
+<br>
+<li>Thành tích ngoại khoá</li>
+<ul>
+<li>Quán quân cuộc thi tranh biện “Youth Voices Debate Championship 2024”</li>
+<li>Thành viên CLB Văn học và CLB Tranh biện</li>
+<li>Tham gia các hoạt động tình nguyện và dự án cộng đồng về giáo dục</li>
+</ul>
+</ol>
+</div>
+<br>
+<button onclick="showPage('home')">⬅ Quay lại</button>
+<br>
+<hr>
+<p style="text-align:justify"><b>Thông tin liên hệ</b></p>
+<p style="text-align:justify; font-size:17px">Email: wsthukhoa@gmail.com</p>
+<p style="text-align:justify;font-size:17px" >SĐT: 0123 0456 789</p>
+
+<footer>
+
+<p>© 2026 Workshop Thủ Khoa</p>
+
+</footer>
+</div>
+
+
+<!-- ================= TRANG 5 ================= -->
+<div id="page5" class="page">
+<header>
+
+<div class="content">
+
+<div class="text">
+
+<h1 style="font-size:50px">
+Workshop</h1>
+<h1 style="color:#68191e; font-size: 50px">Chia sẻ
+Kinh nghiệm <span style="color:#68191e">Thủ khoa</span>
+</h1>
+
+<p><i>Tri thức ở đâu chúng ta vươn tới đó</i></p>
+
+</div>
+
+<div class="image">
+
+<img src="https://cdn.tgdd.vn/Files/2021/02/03/1325393/60-nhung-cau-noi-hay-ve-hoc-tap-tao-dong-luc-co-g-7.jpg">
+
+</div>
+
+</div>
+
+</header>
+
+<h1 style="text-align:center;color:#68191e" >Đăng ký</h1>
+<div class="container">
+<p style="text-align:left"> Thời gian: 21/4/2026 (9h-16h)</p>
+<p style="text-align:left"> Địa điểm: THPT Thăng Long, 44 Tạ Quang Bửu, quận Hai Bà Trưng, Hà Nội</p>
+<p style="text-align:left"> Chỉ đường: <a href="https://maps.app.goo.gl/hrjTEsn5L8E7M85v5">tại đây</a></p>
+<p style=" color:#6c0820"><i>“Bước đầu tiên luôn là bước quan trọng nhất.”</i></p>
+<p style="text-align:justify">
+Hãy đăng ký tham gia workshop để có cơ hội học hỏi kinh nghiệm,
+giao lưu với các thủ khoa và chuẩn bị tốt hơn cho hành trình học tập của mình.
+</p>
+<section class="form-section">
+
+<div class="form-box">
+
+<form>
+
+<div class="form-group">
+<input type="text" placeholder="Họ và tên">
+</div>
+
+<div class="form-group">
+<input type="text" placeholder="Trường">
+</div>
+
+<div class="form-group">
+<input type="text" placeholder="Lớp">
+</div>
+
+<div class="form-group">
+<input type="email" placeholder="Email">
+</div>
+
+<div class="form-group">
+<textarea rows="3" placeholder="Ghi chú"></textarea>
+</div>
+
+<button type="submit">Gửi</button>
+</form>
+</div>
+
+</section>
+<button onclick="showPage('home')">⬅ Quay lại</button>
+<br>
+<hr>
+<p style="text-align:justify"><b>Thông tin liên hệ</b></p>
+<p style="text-align:justify; font-size:17px">Email: wsthukhoa@gmail.com</p>
+<p style="text-align:justify;font-size:17px" >SĐT: 0123 0456 789</p>
+
+<footer>
+
+<p>© 2026 Workshop Thủ Khoa</p>
+
+</footer>
+</div>
+</div>
+
+
+
+<!-- SCRIPT -->
+<script>
+function showPage(pageId){
+document.querySelectorAll('.page').forEach(p=>{
+p.classList.remove('active');
+});
+document.getElementById(pageId).classList.add('active');
+}
+function toggle(card){
+let text = card.querySelector("p");
+text.style.display = text.style.display === "block" ? "none" : "block";
+}
+</script>
+
+</body>
+</html>
